@@ -14,5 +14,6 @@ The recommended time between executions for PIE is anywhere between 10 to 15 min
 
 # Reference Articles
 ## O365reports
-Schedule PowerShell Script using Task Scheduler
-https://o365reports.com/2019/08/02/schedule-powershell-script-task-scheduler/
+<a href="https://o365reports.com/2019/08/02/schedule-powershell-script-task-scheduler/" target="_blank">Schedule PowerShell Script using Task Scheduler</a>
+
+

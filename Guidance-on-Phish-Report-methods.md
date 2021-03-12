@@ -1,3 +1,12 @@
+- [Microsoft Office 365:](#microsoft-office-365-)
+  * [For more information visit:](#for-more-information-visit-)
+    + [Reference Configuration Screenshot](#reference-configuration-screenshot)
+- [KnowBe4 PhishAlert:](#knowbe4-phishalert-)
+  * [For more information visit:](#for-more-information-visit--1)
+    + [Microsoft Exchange:](#microsoft-exchange-)
+    + [Microsoft 365:](#microsoft-365-)
+    + [Gmail:](#gmail-)
+
 # Microsoft Office 365:
 Establish a user submission policy to enable forwarding a copy of any reported Phishing e-mail message to be forwarded to a dedicated inbox in addition to being submitted to Microsoft for evaluation.  
 

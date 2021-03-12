@@ -5,7 +5,7 @@ Establish a user submission policy to enable forwarding a copy of any reported P
 https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/user-submission?view=o365-worldwide
 
 ### Reference Configuration Screenshot
-
+![Office365 Report Phishing to PIE](https://raw.githubusercontent.com/LogRhythm-Tools/PIE/main/images/wiki/GoPRm/365SnCUserSubmission_v1.png)
 
 # KnowBe4 PhishAlert:
 KnowBe4 is a platform designed for simulated Phishing testing and knowledge enablement.  KnowBe4 offers a free PhishAlert integration that enables users to report suspicious e-mails; this service provides data in a format that is compatible with PIE.
